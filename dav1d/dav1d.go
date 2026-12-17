@@ -7,7 +7,7 @@ import (
 var repo = &ku.RepoInfo{
 	Url:  "https://github.com/videolan/dav1d",
 	Name: "dav1d",
-	Tag:  "1.5.4",
+	Tag:  "1.5.5",
 }
 
 func BuildDav1d(be *ku.BuildEnv) {
